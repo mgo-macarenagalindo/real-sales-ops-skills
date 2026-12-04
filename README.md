@@ -68,6 +68,16 @@ Son solo texto: cada skill es una carpeta con un `SKILL.md` (las instrucciones q
 
 ---
 
+## Skills para clientes
+
+Pensadas para pasarle a un cliente (no son del currículum del programa).
+
+| Skill | Carpeta | Zip para claude.ai |
+|---|---|---|
+| Diseño gráfico: reglas básicas | [skills/diseno-grafico-basico](skills/diseno-grafico-basico) | [zips/diseno-grafico-basico.zip](zips/diseno-grafico-basico.zip) |
+
+---
+
 ## Skills de terceros incluidas
 
 En [skills-terceros/](skills-terceros) hay 11 skills de otros autores, copiadas **sin modificar** porque su licencia lo permite. Cada una trae su `LICENSE` original y un `ORIGEN.md` con de dónde sale, versión y cómo instalar la última:
